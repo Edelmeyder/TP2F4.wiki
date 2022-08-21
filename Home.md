@@ -1,3 +1,3 @@
 # Welcome to the TP2F4 wiki!
 <br>
-[Bitácora](bitacora)
+[Bitácora](https://github.com/Edelmeyder/TP2F4/wiki/Bitacora)
