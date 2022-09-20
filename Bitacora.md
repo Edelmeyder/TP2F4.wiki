@@ -4,6 +4,7 @@
 
 |Fecha|¿Qué se hizo?|Problemas|
 |-----|-------------|---------|
-|18/08/2022|En clase el profesor nos mostró el funcionamiento actual del sistema. <img src="https://user-images.githubusercontent.com/56047945/185806924-2cf9a412-1cea-413a-92c0-8027b30a4420.jpg" alt="drawing" width="500"/>|No aplica|
+|18/08/22|En clase el profesor nos mostró el funcionamiento actual del sistema. <img src="https://user-images.githubusercontent.com/56047945/185806924-2cf9a412-1cea-413a-92c0-8027b30a4420.jpg" alt="drawing" width="500"/>|No aplica|
 |20/9/22 (Prof.)|Pueden utilizar como referencia y para verificación de lo construido los esquemas de interconexiones que les envié por correo, como éste ![Esq1](https://github.com/ftinetti/imgs/blob/main/Esq1.png)|verificar lo construido con los esquemas y reconstruir los esquemas con el nuevo hardware, tal como se indica en la evaluación del Plan de Proyecto|
 |20/9/22 (Prof.)|También documentar aquí qué hardware se utiliza vía biblioteca y qué hardware directamente manipulando pines, para luego también poder identificarlo rápidamente en el código fuente|Lo que originalmente son 2 proyectos del IDE van a ser uno solo, se recomienda poner en diferentes .cpp del mismo proyecto cada conjunto de funciones (o función) que maneja un módulo de hardware (si no se entiende, consultar en clase|
+|20/09/22|Refactorizando el código existente. Avance subido a branch edelmiro.||
