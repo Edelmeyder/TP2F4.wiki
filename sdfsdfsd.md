@@ -1,1 +1,0 @@
-|20/9/22|Pueden utilizar como referencia y para verificación de lo construido los esquemas de interconexiones que les envié por correo, como éste ![Esq1](https://github.com/ftinetti/imgs/blob/main/Esq1.png)|verificar lo construido con los esquemas y reconstruir los esquemas con el nuevo hardware, tal como se indica en la evaluación del Plan de Proyecto|
