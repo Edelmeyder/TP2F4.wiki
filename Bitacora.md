@@ -10,4 +10,3 @@
 |20/09/22|Refactorizando el código existente. Avance subido a branch edelmiro.||
 |21/09/22|Testeado y debugueado del código del Arduino UNO, todo funcionando en el robot. Al día en branch edelmiro.[Video](https://youtu.be/fEiRBP4GxD8) El funcionamiento es casi el mismo excepto que ahora hay un pequeño delay luego de instrucciones de dirección o bocina para evitar que el envío de varios comandos seguidos de esas categorías se ejecuten como uno solo..|Feliz día del estudiante!|
 |22/9/22 (Prof.)|Verificar partes de hardware. En el branch ya están los .h y .cpp y creo que con eso quedará bien a menos que veamos algo diferente en el transcurso del desarrollo|Enumerar harwdware disponible y faltante para completar en clase. Enumerar/describir las conexiones de pines y bibliotecas a usar o usadas en el proyecto|
-|2/9/9| ffggdfg|tffhgf|
